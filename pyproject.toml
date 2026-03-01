@@ -1,0 +1,20 @@
+[project]
+name = "rawdata-ingestion"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-api-python-client>=2.190.0",
+    "gspread>=6.2.1",
+    "kaleido>=1.2.0",
+    "numpy>=2.4.2",
+    "pandas>=3.0.1",
+    "plotly>=6.5.2",
+    "polars>=1.38.1",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "pytz>=2025.2",
+    "supabase>=2.27.3",
+    "tzdata>=2025.3",
+]

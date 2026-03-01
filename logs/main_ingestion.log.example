@@ -1,0 +1,62 @@
+
+------------------------------------------------------------------------------------------
+--------------------------------- DATA INGESTION STARTED ---------------------------------
+------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------
+ PROCESS: [TABLE NAME]
+------------------------------------------------------------------------------------------
+Successfully connected to sheet: [SHEET NAME] | Tab Name: [TAB NAME]
+Validation complete. 36 rows cleared.
+36 rows available. Uploading to [TABLE NAME]
+SUCCESS: Uploaded to Supabase at Feb 27, 2026 at 01:06 AM PST.
+STATUS: Processed 36 rows in 3.11s
+
+------------------------------------------------------------------------------------------
+PROCESS: [TABLE NAME]
+------------------------------------------------------------------------------------------
+Successfully connected to sheet: [SHEET NAME] | Tab Name: [TAB NAME]
+Validation complete. 25 rows cleared.
+25 rows available. Uploading to [TABLE NAME]
+SUCCESS: Uploaded to Supabase at Feb 27, 2026 at 01:06 AM PST.
+STATUS: Processed 25 rows in 1.46s
+
+------------------------------------------------------------------------------------------
+ PROCESS: [TABLE NAME]
+------------------------------------------------------------------------------------------
+Successfully connected to sheet: [SHEET NAME] | Tab Name: [TAB NAME]
+Validation complete. 172 rows cleared.
+172 rows available. Uploading to [TABLE NAME]
+SUCCESS: Uploaded to Supabase at Feb 27, 2026 at 01:06 AM PST.
+STATUS: Processed 172 rows in 1.45s
+
+------------------------------------------------------------------------------------------
+ PROCESS: [TABLE NAME]
+------------------------------------------------------------------------------------------
+Successfully connected to sheet: [SHEET NAME] | Tab Name: [TAB NAME]
+Validation complete. 121 rows cleared.
+121 rows available. Uploading to [TABLE NAME]
+SUCCESS: Uploaded to Supabase at Feb 27, 2026 at 01:06 AM PST.
+STATUS: Processed 121 rows in 1.47s
+
+------------------------------------------------------------------------------------------
+ PROCESS: [TABLE NAME]
+------------------------------------------------------------------------------------------
+Successfully connected to sheet: [SHEET NAME] | Tab Name: [TAB NAME]
+Validation complete. 72 rows cleared.
+72 rows available. Uploading to [TABLE NAME]
+SUCCESS: Uploaded to Supabase at Feb 27, 2026 at 01:06 AM PST.
+STATUS: Processed 72 rows in 1.5s
+
+------------------------------------------------------------------------------------------
+-------------------------------- DATA INGESTION FINISHED ---------------------------------
+------------------------------------------------------------------------------------------
+STATISTICS:
+- Total Time: 9.0s
+- Tasks: 5/5 completed successfully
+- Total Rows Processed: 426
+
+==========================================================================================
+LOG SAVED TO: [Parent Project Directory]/[Project Directory]/logs/main_extractions.log        
+==========================================================================================
+
